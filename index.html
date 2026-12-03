@@ -3,18 +3,268 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lucas Caridade's academic portfolio in bioinformatics and computational biology.">
+  <meta name="theme-color" content="#f4f6fb">
   <title>Lucas Caridade | Portfolio</title>
+  <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="alternate" hreflang="pt-PT" href="pt.html">
+  <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
-  <main>
-    <h1>Lucas Caridade</h1>
-    <p>MSc student in Bioinformatics and Computational Biology at the University of Porto.</p>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="layout" id="top">
+    <aside class="sidebar" aria-label="Profile and navigation">
+      <img class="profile-photo" src="assets/images/profile_photo.jpeg" width="400" height="400" alt="Portrait of Lucas Caridade">
+      <h1 class="name">Lucas Caridade</h1>
+      <nav aria-label="Portfolio">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#activities">Activities</a>
+        <a href="#awards">Awards</a>
+        <a href="#skills">Skills</a>
+        <a class="cv-tab" href="#cv">CV</a>
+      </nav>
+      <div class="language-switch" role="group" aria-label="Language">
+        <a href="pt.html" hreflang="pt-PT" lang="pt-PT" aria-label="Português de Portugal">PT</a>
+        <span aria-hidden="true">|</span>
+        <a href="index.html" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a>
+      </div>
+    </aside>
 
-    <h2>Projects</h2>
-    <ul>
-      <li>VisualRunning — running form analysis from video</li>
-      <li>nf-bam2identity — a Nextflow pipeline for genetic relatedness analysis</li>
-    </ul>
-  </main>
+    <main id="main" tabindex="-1">
+      <section class="intro" id="about" aria-labelledby="about-title">
+        <div class="about-copy">
+          <h2 class="label" id="about-title">About</h2>
+          <div class="bio">
+            <p>I’m currently in the final year of my MSc in Bioinformatics and Computational Biology at the Faculty of Sciences, University of Porto, where I represent my year on the <a href="https://sigarra.up.pt/fcup/en/cur_geral.cur_comissao_acomp_list?pv_curso_id=16821">programme committee</a>. I’m also a member of <a href="https://www.linkedin.com/company/nubiup">NUBI</a> (Núcleo Universitário de Bioinformática) and contribute to its Education and Training Department. For my dissertation, I’m applying unsupervised learning methods to whole-genome sequencing data to explore genetic heterogeneity in biomarker-confirmed Alzheimer disease.</p>
+            <p>Previously, I earned a First-Class BSc (Hons) in Biomedical Science at the University of Hertfordshire in the UK, where I also received the Gold Go Herts Award for my extracurricular involvement and personal and professional development. During my degree, I completed a year-long research placement with the Cancer Signalling &amp; Metabolism group at i3S in Porto, Portugal.</p>
+          </div>
+          <a class="button" href="#projects">Explore my projects</a>
+          <ul class="profile-links" aria-label="External profiles">
+            <li><a href="https://github.com/lc-blip"><img src="assets/icons/github.svg" alt="" width="20" height="20">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/lucasfcaridade/"><img src="assets/icons/linkedin.svg" alt="" width="20" height="20">LinkedIn</a></li>
+            <li><a href="https://www.cienciavitae.pt/portal/EA12-CAFA-C56E"><img class="ciencia-logo" src="assets/icons/ciencia-id.svg" alt="CIÊNCIA ID" lang="pt"></a></li>
+            <li><a href="https://orcid.org/0009-0007-0783-5763"><img src="assets/icons/orcid.svg" alt="" width="20" height="20">ORCID iD</a></li>
+          </ul>
+        </div>
+        <button class="dna" type="button" aria-label="Pause DNA animation" aria-pressed="false" disabled>
+          <span style="--step: 0"></span>
+          <span style="--step: 1"></span>
+          <span style="--step: 2"></span>
+          <span style="--step: 3"></span>
+          <span style="--step: 4"></span>
+          <span style="--step: 5"></span>
+          <span style="--step: 6"></span>
+          <span style="--step: 7"></span>
+          <span style="--step: 8"></span>
+          <span style="--step: 9"></span>
+          <span style="--step: 10"></span>
+          <span style="--step: 11"></span>
+          <span style="--step: 12"></span>
+          <span style="--step: 13"></span>
+          <span style="--step: 14"></span>
+          <span style="--step: 15"></span>
+          <span style="--step: 16"></span>
+        </button>
+      </section>
+
+      <section class="section" id="experience" aria-labelledby="experience-title">
+        <h2 id="experience-title">Experience</h2>
+        <div class="record-list">
+          <article class="record">
+            <p class="label">BIOPOLIS-CIBIO · Feb–Jun 2026</p>
+            <h3>Bioinformatics Research Intern</h3>
+            <p>Applied ANGSD and NgsRelate to grapevine sequencing data in BAM format to assess genetic identity and relatedness as part of the Plant Biology group. Developed Bash workflows for SLURM and built <a href="https://github.com/lc-blip/nf-bam2identity">nf-bam2identity</a>, a reproducible Nextflow pipeline with Docker.</p>
+          </article>
+          <article class="record">
+            <p class="label">i3S · Sep 2023–Aug 2024</p>
+            <h3>Biomedical Research Intern</h3>
+            <p>Combined molecular biology techniques with bioimage analysis in QuPath to investigate the impact of endocrine disruptors in zebrafish with thyroid-targeted BRAF overexpression as part of the Cancer Signalling &amp; Metabolism group. Presented the project as an oral communication at <a href="#activities">IJUP 2024</a>.</p>
+          </article>
+          <article class="record">
+            <p class="label">Herts Sports Village · Sep 2022–May 2023 and Sep 2024–May 2025</p>
+            <h3>University Sports Programme Instructor</h3>
+            <p>Organised and led multisport sessions and encouraged student participation in university sport. Elected representative of the ClubSport Instructor Team within the competitive sport branch of the University Sports Programme.</p>
+          </article>
+          <article class="record">
+            <p class="label">University of Hertfordshire · Mar 2022–May 2023</p>
+            <h3>Student Representative</h3>
+            <p>Supported prospective students and represented the Biomedical Sciences programme at university events.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="education" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <div class="record-list">
+          <article class="record">
+            <p class="label">Faculty of Sciences, University of Porto · Porto, Portugal · Sep 2025–Present</p>
+            <h3><a href="https://sigarra.up.pt/fcup/pt/cur_geral.cur_view?pv_curso_id=16821">MSc in Bioinformatics and Computational Biology</a></h3>
+            <ul class="education-points">
+              <li>My dissertation applies unsupervised learning to whole-genome sequencing data to study genetic heterogeneity in biomarker-confirmed Alzheimer disease.</li>
+              <li>I was elected to represent my year on the <a href="https://sigarra.up.pt/fcup/en/cur_geral.cur_comissao_acomp_list?pv_curso_id=16821">programme committee</a>.</li>
+              <li>I’m a member of NUBI and contribute to its Education and Training Department.</li>
+            </ul>
+          </article>
+          <article class="record">
+            <p class="label">University of Hertfordshire · Hatfield, England · Sep 2021–Jun 2025</p>
+            <h3><a href="https://www.herts.ac.uk/courses/undergraduate/biomedical-science">BSc (Hons) in Biomedical Science</a></h3>
+            <ul class="education-points">
+              <li>My final-year project combined experiments with medulloblastoma cell lines and computational analysis of microRNAs as potential biomarkers.</li>
+              <li>During a year-long placement with the Cancer Signalling &amp; Metabolism group at i3S in Porto, Portugal, I investigated the effects of endocrine disruptors in zebrafish with thyroid-targeted BRAF overexpression.</li>
+              <li>I graduated with First Class Honours and received the <a href="#awards">Gold Go Herts Award</a>.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <h2 id="projects-title">Projects</h2>
+        <div class="project-grid">
+          <article class="project">
+            <div class="project-heading">
+              <p class="label">Bioinformatics</p>
+            </div>
+            <h3><a href="https://github.com/lc-blip/nf-bam2identity">nf-bam2identity</a></h3>
+            <p>A mini-pipeline that uses Nextflow, ANGSD and ngsRelate to analyse identity by state (IBS) and identity by descent (IBD) from BAM files.</p>
+          </article>
+          <article class="project">
+            <div class="project-heading">
+              <p class="label">Computer Vision</p>
+              <span class="project-note">Coming soon</span>
+            </div>
+            <h3><a href="https://github.com/lc-blip/nf_VisualRunning">VisualRunning</a></h3>
+            <p>A tool that provides feedback on running form by using pose estimation to track body landmarks in video.</p>
+          </article>
+          <article class="project">
+            <div class="project-heading">
+              <p class="label">Bioinformatics</p>
+              <span class="project-note">Coming soon</span>
+            </div>
+            <h3><a href="https://github.com/lc-blip/VCF_Flow">VCF_Flow</a></h3>
+            <p>A Nextflow pipeline for VCF analysis that uses PLINK to process samples and assess missing genotype data.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="activities" aria-labelledby="activities-title">
+        <h2 id="activities-title">Activities</h2>
+        <div class="record-list">
+          <article class="record">
+            <p class="label">Attendee · November 2026</p>
+            <h3>North.PT Precision Medicine Meeting on Medical Genomics</h3>
+            <p>Attended the meeting in Porto, Portugal, where national and international genomics experts discussed the future of genomics in Northern Portugal in the context of the i3S-HEALTH initiative.</p>
+            <div class="record-actions">
+              <a class="button button-small" href="https://www.linkedin.com/posts/lucasfcaridade_yesterday-i-spent-the-day-at-the-northpt-ugcPost-7532379401544597505-CCuY/">LinkedIn post</a>
+            </div>
+          </article>
+          <article class="record">
+            <p class="label">Oral presentation · November 2026</p>
+            <h3>Speed Talk – 13th i3S Annual Meeting</h3>
+            <p>Presented early-stage work from my master’s dissertation at the i3S Annual Meeting in Póvoa de Varzim, Portugal.</p>
+            <div class="record-actions">
+              <a class="button button-small" href="https://www.i3s.up.pt/event.php?v=410">Event programme</a>
+              <a class="button button-small" href="https://www.linkedin.com/posts/lucasfcaridade_this-morning-i-had-the-opportunity-to-present-ugcPost-7524449139573563392-ZWmv/">LinkedIn post</a>
+              <a class="button button-small" href="assets/documents/i3s-annual-meeting-2026-attendance.pdf">Attendance certificate (PDF)</a>
+            </div>
+          </article>
+          <article class="record">
+            <p class="label">Attendee · July 2026</p>
+            <h3>5th GenomePT Symposium</h3>
+            <p>Attended the GenomePT Symposium at the Faculty of Sciences of the University of Lisbon in Lisbon, Portugal, where researchers discussed the current state and future directions of genomics in Portugal.</p>
+            <div class="record-actions">
+              <a class="button button-small" href="https://www.genomept.pt/">Organiser website</a>
+              <a class="button button-small" href="assets/documents/GenomePT_Certificate.pdf">Participation certificate (PDF)</a>
+            </div>
+          </article>
+          <article class="record">
+            <p class="label">Poster presentation · 2025</p>
+            <h3>Final-year research poster – University of Hertfordshire</h3>
+            <p>Presented my bachelor’s final-year project on potential therapeutic strategies for medulloblastoma at the University of Hertfordshire.</p>
+            <div class="record-actions">
+              <a class="button button-small" href="https://www.linkedin.com/posts/lucasfcaridade_almost-there-today-i-had-the-opportunity-share-7312917619144060929-GuFO/">LinkedIn post</a>
+            </div>
+          </article>
+          <article class="record">
+            <p class="label">Oral presentation · May 2024</p>
+            <h3>IJUP 2024</h3>
+            <p>Presented my internship research project on the impact of endocrine disruptors in zebrafish with thyroid-targeted BRAF overexpression.</p>
+            <div class="record-actions">
+              <a class="button button-small" href="https://www.up.pt/ijup/wp-content/uploads/sites/892/2024/05/IJUP2024-Programa-Detalhado_final.pdf#page=17">Programme (PDF)</a>
+              <a class="button button-small" href="assets/documents/ijup-2024-certificate.pdf">Certificate (PDF)</a>
+            </div>
+          </article>
+          <article class="record">
+            <p class="label">Attendee · November 2023</p>
+            <h3>10th i3S Annual Meeting</h3>
+            <p>Attended the 10th i3S Annual Meeting in Póvoa de Varzim, Portugal. The programme included research talks, speed talks and sessions on translational research.</p>
+            <div class="record-actions">
+              <a class="button button-small" href="https://www.i3s.up.pt/event?v=276">Event programme</a>
+              <a class="button button-small" href="assets/documents/i3s-annual-meeting-2023-attendance.pdf">Attendance certificate (PDF)</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="awards" aria-labelledby="awards-title">
+        <h2 id="awards-title">Awards</h2>
+        <article class="record">
+          <p class="label">University of Hertfordshire</p>
+          <h3>Gold Go Herts Award</h3>
+          <p>Recognised for extracurricular involvement and personal and professional development.</p>
+          <a class="button button-small" href="assets/documents/go-herts-award-certificate.pdf">View certificate (PDF)</a>
+        </article>
+      </section>
+
+      <section class="section" id="skills" aria-labelledby="skills-title">
+        <h2 id="skills-title">Skills</h2>
+        <div class="project-grid">
+          <div class="record">
+            <h3 class="skill-title"><img src="assets/icons/python.svg" alt="" width="24" height="24">Python</h3>
+            <p>Write scripts to process, analyse and visualise data, and automate recurring tasks in bioinformatics and computer vision projects.</p>
+          </div>
+          <div class="record">
+            <h3 class="skill-title"><img src="assets/icons/git.svg" alt="" width="24" height="24"><img src="assets/icons/github.svg" alt="" width="24" height="24">Git and GitHub</h3>
+            <p>Use Git to manage version history and review changes, and GitHub to share code and document how to run projects.</p>
+          </div>
+          <div class="record">
+            <h3 class="skill-title"><img src="assets/icons/gnubash.svg" alt="" width="24" height="24"><img src="assets/icons/linux.svg" alt="" width="24" height="24">Bash and Linux</h3>
+            <p>Write Bash scripts on Linux to automate sequencing data processing and run bioinformatics jobs on SLURM clusters.</p>
+          </div>
+          <div class="record">
+            <h3 class="skill-title"><img src="assets/icons/nextflow.svg" alt="" width="24" height="24">Nextflow</h3>
+            <p>Build reproducible bioinformatics workflows, including nf-bam2identity for genetic relatedness analysis.</p>
+          </div>
+          <div class="record">
+            <h3 class="skill-title"><img src="assets/icons/docker.svg" alt="" width="24" height="24">Docker</h3>
+            <p>Package workflow dependencies in containers so analyses can run in consistent environments across machines.</p>
+          </div>
+          <div class="record">
+            <h3 class="skill-title"><img src="assets/icons/codex.svg" alt="" width="24" height="24">Responsible AI-assisted coding with Codex</h3>
+            <p>Use Codex to implement changes and troubleshoot issues, then review the proposed edits and verify their behaviour.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="cv" aria-labelledby="cv-title">
+        <h2 id="cv-title">CV</h2>
+        <div class="record">
+          <p class="label">English · PDF</p>
+          <div class="cv-actions">
+            <a class="button" href="assets/documents/Lucas_Caridade_CV_En_Public.pdf">Open CV</a>
+            <a href="assets/documents/Lucas_Caridade_CV_En_Public.pdf" download>Download PDF</a>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <span>Lucas Caridade</span>
+        <a href="#top">Back to top</a>
+      </footer>
+    </main>
+  </div>
+  <script src="assets/js/helix.js" defer></script>
 </body>
 </html>
